@@ -460,6 +460,6 @@ int main()
 # Output:
 <img width="1462" height="742" alt="image" src="https://github.com/user-attachments/assets/009582d8-07db-4491-95c0-a28d60e1f3b2" />
 # Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
+Thus, the program was implemented and executed successfully, and the required output was obtained..
 
 
